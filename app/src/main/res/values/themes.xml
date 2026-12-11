@@ -1,0 +1,4 @@
+<resources>
+    <!-- Tema con ActionBar: ahí se muestra el título de cada pantalla y la flecha atrás. -->
+    <style name="Theme.NavegacionXml" parent="Theme.Material3.DayNight" />
+</resources>

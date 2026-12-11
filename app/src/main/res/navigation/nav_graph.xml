@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Grafo de navegación: las 3 pantallas (destinos) y cómo se pasa de una a otra (acciones).
+    Android Studio lo muestra como diagrama en la pestaña "Design".
+
+    pantalla 1 -> pantalla 2 -> pantalla 3 -> (vuelve) pantalla 1
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/pantallaUno">
+
+    <fragment
+        android:id="@+id/pantallaUno"
+        android:name="com.example.navegacionxml.PantallaUnoFragment"
+        android:label="@string/titulo_pantalla_uno"
+        tools:layout="@layout/fragment_pantalla_uno">
+        <action
+            android:id="@+id/action_uno_a_dos"
+            app:destination="@id/pantallaDos" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pantallaDos"
+        android:name="com.example.navegacionxml.PantallaDosFragment"
+        android:label="@string/titulo_pantalla_dos"
+        tools:layout="@layout/fragment_pantalla_dos">
+        <action
+            android:id="@+id/action_dos_a_tres"
+            app:destination="@id/pantallaTres" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pantallaTres"
+        android:name="com.example.navegacionxml.PantallaTresFragment"
+        android:label="@string/titulo_pantalla_tres"
+        tools:layout="@layout/fragment_pantalla_tres">
+        <!--
+            Volver al inicio: popUpTo + inclusive saca de la pila las pantallas 3, 2 y 1
+            y crea una pantalla 1 nueva (con el campo vacío). Así, "atrás" cierra la app
+            en vez de regresar a la pantalla 3.
+        -->
+        <action
+            android:id="@+id/action_tres_a_uno"
+            app:destination="@id/pantallaUno"
+            app:popUpTo="@id/pantallaUno"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>

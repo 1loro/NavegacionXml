@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Navegación XML</string>
+
+    <string name="titulo_pantalla_uno">Pantalla 1</string>
+    <string name="titulo_pantalla_dos">Pantalla 2</string>
+    <string name="titulo_pantalla_tres">Pantalla 3</string>
+
+    <string name="pregunta">Escribe una palabra</string>
+    <string name="error_vacio">Escribe algo antes de continuar</string>
+    <string name="boton_siguiente">Siguiente</string>
+    <string name="boton_inicio">Volver al inicio</string>
+
+    <!-- %1$s = palabra, %2$d = número -->
+    <string name="recibida">Recibí la palabra:\n\n%1$s</string>
+    <string name="letras">Tiene %1$d letras</string>
+    <string name="resumen">La palabra era \"%1$s\" (%2$d letras).\n\nAl revés: %3$s</string>
+</resources>
