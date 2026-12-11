@@ -1,6 +1,6 @@
 # NavegacionXml
 
-Mini proyecto Android hecho **para aprender** cómo funciona el Navigation Component con vistas XML (sin Compose). No es una app para publicar.
+Mini proyecto Android hecho **para aprender** cómo funciona el Navigation Component con vistas XML (sin Compose). 
 
 ## Qué practica
 
@@ -19,6 +19,3 @@ Pantalla 1 (escribe una palabra)
   -> vuelve a Pantalla 1
 ```
 
-## Cómo correrlo
-
-Abrir la carpeta en Android Studio y ejecutar el módulo `app`.
